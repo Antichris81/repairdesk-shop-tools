@@ -73,5 +73,4 @@ code.
 
 ## License
 
-License to be finalized before the first public release (MIT is the
-intended default).
+MIT — see [LICENSE](LICENSE).
