@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+# Real shop data never belongs in this repo
+data/
+exports/
+*.csv
